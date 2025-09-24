@@ -1,0 +1,17 @@
+[project]
+name = "taxi-demand"
+version = "0.1.0"
+description = "Built a machine learning model to forecast taxi demand using historical trip, time, and weather data. Applied feature engineering and advanced algorithms (XGBoost, LSTM) to capture spatial–temporal patterns. Improved demand prediction accuracy to optimize fleet allocation and reduce passenger wait times."
+authors = [
+    {name = "Utkarsh Pandey",email = "66623230+utkarsh820@users.noreply.github.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = "3.12"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
